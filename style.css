@@ -1,0 +1,30 @@
+*{margin: 0;
+padding: 0;
+box-sizing: 0;
+}
+
+p{font-family:poppins;
+    font-weight: light;
+}
+ /* popins, roboto/oswald */
+ #section1{padding: 30px;}
+#section2{display: flex;}
+
+main{width: 40%;
+height: 50vh;
+/* border: solid black 1px; */
+padding: 2.5%;
+margin-left: 2.5%;
+background-color: rgb(249, 253, 252);
+border-radius: 12px;}
+
+aside{width: 40%;
+    height: 50vh;
+    /* border: solid red 1px; */
+margin-left: 2.5%;
+padding: 2.5%;
+background-color: rgb(249, 253, 252);
+border-radius: 12px;}
+h2{color: coral;
+font-family:Verdana, Geneva, Tahoma, sans-serif}
+h1{color: rgb(27, 27, 92);}
